@@ -1,0 +1,22 @@
+programa {
+  funcao inicio() {
+    inteiro numeros [10]
+    inteiro i 
+    inteiro maior
+
+    para (i = 0; i<10 ;i++)
+    {
+      escreva("digiteo numero: ")
+      leia(numeros[i])
+    }
+    maior = numeros[0]
+    para (i = 1; i < 10 ; i++)
+    {
+      se (numeros [i] > maior)
+      {
+        maior = numeros [i]
+      }
+    }
+    escreva("\n o maior numero digitado foi", maior)
+  }
+}
